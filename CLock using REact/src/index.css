@@ -1,0 +1,22 @@
+body{
+  background-image: url(assets/20250805_144210.jpg);
+  background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+/* .class container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 6px;
+} */
+ .clock{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 6rem;
+  color: white;
+  font-family: 'Arial', sans-serif;}
